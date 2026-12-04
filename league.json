@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:43:16Z",
+  "generated_at": "2026-12-04T18:07:02Z",
   "source": "Sleeper API (public, read-only)",
   "root_league_id": "1359238964875132928",
   "followed_season_rollover": false,
@@ -233,18 +233,18 @@
           "team": "PIT",
           "age": 28,
           "exp": 7,
-          "injury": null,
+          "injury": "Questionable",
           "rank": 73
         },
         {
-          "id": "7567",
-          "name": "Kenny Gainwell",
+          "id": "11583",
+          "name": "Jonathon Brooks",
           "pos": "RB",
-          "team": "TB",
-          "age": 27,
-          "exp": 5,
-          "injury": "IR",
-          "rank": 86
+          "team": "CAR",
+          "age": 23,
+          "exp": 2,
+          "injury": null,
+          "rank": 88
         },
         {
           "id": "12545",
@@ -351,14 +351,14 @@
           "rank": 46
         },
         {
-          "id": "11583",
-          "name": "Jonathon Brooks",
+          "id": "7567",
+          "name": "Kenny Gainwell",
           "pos": "RB",
-          "team": "CAR",
-          "age": 23,
-          "exp": 2,
-          "injury": null,
-          "rank": 88
+          "team": "TB",
+          "age": 27,
+          "exp": 5,
+          "injury": "IR",
+          "rank": 86
         },
         {
           "id": "8126",
@@ -439,14 +439,14 @@
           "rank": 7
         },
         {
-          "id": "12527",
-          "name": "Ashton Jeanty",
+          "id": "13286",
+          "name": "Jadarian Price",
           "pos": "RB",
-          "team": "LV",
+          "team": "SEA",
           "age": 23,
-          "exp": 1,
-          "injury": null,
-          "rank": 12
+          "exp": 0,
+          "injury": "Questionable",
+          "rank": 52
         },
         {
           "id": "10236",
@@ -469,6 +469,16 @@
           "rank": 91
         },
         {
+          "id": "4943",
+          "name": "Sam Darnold",
+          "pos": "QB",
+          "team": "SEA",
+          "age": 29,
+          "exp": 8,
+          "injury": null,
+          "rank": 92
+        },
+        {
           "id": "12499",
           "name": "Elic Ayomanor",
           "pos": "WR",
@@ -485,7 +495,7 @@
           "team": "SEA",
           "age": 33,
           "exp": 9,
-          "injury": null,
+          "injury": "Questionable",
           "rank": 196
         },
         {
@@ -507,16 +517,6 @@
           "exp": 8,
           "injury": null,
           "rank": 396
-        },
-        {
-          "id": "9229",
-          "name": "Anthony Richardson Sr.",
-          "pos": "QB",
-          "team": "IND",
-          "age": 24,
-          "exp": 3,
-          "injury": null,
-          "rank": 473
         },
         {
           "id": "11557",
@@ -541,14 +541,14 @@
       ],
       "bench": [
         {
-          "id": "13286",
-          "name": "Jadarian Price",
+          "id": "12527",
+          "name": "Ashton Jeanty",
           "pos": "RB",
-          "team": "SEA",
+          "team": "LV",
           "age": 23,
-          "exp": 0,
+          "exp": 1,
           "injury": null,
-          "rank": 52
+          "rank": 12
         },
         {
           "id": "7553",
@@ -581,16 +581,6 @@
           "rank": 89
         },
         {
-          "id": "4943",
-          "name": "Sam Darnold",
-          "pos": "QB",
-          "team": "SEA",
-          "age": 29,
-          "exp": 8,
-          "injury": null,
-          "rank": 92
-        },
-        {
           "id": "7002",
           "name": "Juwan Johnson",
           "pos": "TE",
@@ -609,6 +599,16 @@
           "exp": 1,
           "injury": null,
           "rank": 104
+        },
+        {
+          "id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "pos": "RB",
+          "team": "JAX",
+          "age": 27,
+          "exp": 3,
+          "injury": null,
+          "rank": 125
         },
         {
           "id": "13276",
@@ -631,6 +631,16 @@
           "rank": 454
         },
         {
+          "id": "9229",
+          "name": "Anthony Richardson Sr.",
+          "pos": "QB",
+          "team": "IND",
+          "age": 24,
+          "exp": 3,
+          "injury": null,
+          "rank": 473
+        },
+        {
           "id": "6451",
           "name": "Stephen Carlson",
           "pos": "TE",
@@ -642,16 +652,6 @@
         }
       ],
       "taxi": [
-        {
-          "id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "pos": "RB",
-          "team": "JAX",
-          "age": 27,
-          "exp": 3,
-          "injury": null,
-          "rank": 125
-        },
         {
           "id": "7090",
           "name": "Darnell Mooney",
@@ -761,7 +761,7 @@
           "team": "CIN",
           "age": 29,
           "exp": 6,
-          "injury": "Questionable",
+          "injury": null,
           "rank": 15
         },
         {
@@ -897,6 +897,16 @@
           "rank": 44
         },
         {
+          "id": "12489",
+          "name": "RJ Harvey",
+          "pos": "RB",
+          "team": "DEN",
+          "age": 25,
+          "exp": 1,
+          "injury": "IR",
+          "rank": 56
+        },
+        {
           "id": "9484",
           "name": "Tucker Kraft",
           "pos": "TE",
@@ -955,16 +965,6 @@
           "exp": 13,
           "injury": null,
           "rank": 180
-        },
-        {
-          "id": "9486",
-          "name": "Dontayvion Wicks",
-          "pos": "WR",
-          "team": "PHI",
-          "age": 25,
-          "exp": 3,
-          "injury": "IR",
-          "rank": 203
         }
       ],
       "taxi": [
@@ -980,16 +980,6 @@
         }
       ],
       "reserve": [
-        {
-          "id": "12489",
-          "name": "RJ Harvey",
-          "pos": "RB",
-          "team": "DEN",
-          "age": 25,
-          "exp": 1,
-          "injury": "IR",
-          "rank": 56
-        },
         {
           "id": "8161",
           "name": "Malik Willis",
@@ -1009,6 +999,16 @@
           "exp": 3,
           "injury": "IR",
           "rank": 147
+        },
+        {
+          "id": "9486",
+          "name": "Dontayvion Wicks",
+          "pos": "WR",
+          "team": "PHI",
+          "age": 25,
+          "exp": 3,
+          "injury": "IR",
+          "rank": 203
         }
       ],
       "player_ids": [
@@ -1299,7 +1299,7 @@
           "team": "LAR",
           "age": 23,
           "exp": 0,
-          "injury": null,
+          "injury": "Out",
           "rank": 242
         },
         {
@@ -1309,7 +1309,7 @@
           "team": "ARI",
           "age": 24,
           "exp": 0,
-          "injury": "Doubtful",
+          "injury": "Out",
           "rank": 287
         }
       ],
@@ -1603,7 +1603,7 @@
           "team": "PIT",
           "age": 28,
           "exp": 5,
-          "injury": null,
+          "injury": "Questionable",
           "rank": 230
         },
         {
@@ -2049,7 +2049,7 @@
           "team": "BUF",
           "age": 27,
           "exp": 4,
-          "injury": null,
+          "injury": "Questionable",
           "rank": 5
         },
         {
@@ -2113,16 +2113,6 @@
           "rank": 77
         },
         {
-          "id": "5022",
-          "name": "Dallas Goedert",
-          "pos": "TE",
-          "team": "PHI",
-          "age": 31,
-          "exp": 8,
-          "injury": "Doubtful",
-          "rank": 94
-        },
-        {
           "id": "11539",
           "name": "Jake Bates",
           "pos": "K",
@@ -2131,6 +2121,16 @@
           "exp": 3,
           "injury": null,
           "rank": 148
+        },
+        {
+          "id": "3271",
+          "name": "Tyler Higbee",
+          "pos": "TE",
+          "team": "LAR",
+          "age": 33,
+          "exp": 10,
+          "injury": null,
+          "rank": 652
         },
         {
           "id": "PHI",
@@ -2171,8 +2171,18 @@
           "team": "LAR",
           "age": 38,
           "exp": 17,
-          "injury": null,
+          "injury": "Questionable",
           "rank": 65
+        },
+        {
+          "id": "5022",
+          "name": "Dallas Goedert",
+          "pos": "TE",
+          "team": "PHI",
+          "age": 31,
+          "exp": 8,
+          "injury": "Doubtful",
+          "rank": 94
         },
         {
           "id": "5012",
@@ -2191,7 +2201,7 @@
           "team": "PIT",
           "age": 29,
           "exp": 6,
-          "injury": null,
+          "injury": "Questionable",
           "rank": 107
         },
         {
@@ -2233,16 +2243,6 @@
           "exp": 7,
           "injury": null,
           "rank": 239
-        },
-        {
-          "id": "IND",
-          "name": "Indianapolis Colts",
-          "pos": "DEF",
-          "team": "IND",
-          "age": null,
-          "exp": null,
-          "injury": null,
-          "rank": 1000000000
         }
       ],
       "taxi": [],
@@ -2275,6 +2275,7 @@
         "13281",
         "13311",
         "2216",
+        "3271",
         "4137",
         "421",
         "4866",
@@ -2290,7 +2291,6 @@
         "7594",
         "8138",
         "9508",
-        "IND",
         "PHI"
       ],
       "profile": {
@@ -2299,11 +2299,11 @@
           "QB": 3,
           "RB": 6,
           "WR": 7,
-          "TE": 3,
+          "TE": 4,
           "K": 2,
-          "DEF": 2
+          "DEF": 1
         },
-        "average_age": 28.3,
+        "average_age": 28.5,
         "age_25_and_under": 5
       }
     },
@@ -2502,7 +2502,7 @@
           "team": "TEN",
           "age": 24,
           "exp": 1,
-          "injury": "Questionable",
+          "injury": "Out",
           "rank": 175
         },
         {
@@ -2678,16 +2678,6 @@
           "rank": 39
         },
         {
-          "id": "7526",
-          "name": "Jaylen Waddle",
-          "pos": "WR",
-          "team": "DEN",
-          "age": 28,
-          "exp": 5,
-          "injury": null,
-          "rank": 42
-        },
-        {
           "id": "8148",
           "name": "Jameson Williams",
           "pos": "WR",
@@ -2718,6 +2708,16 @@
           "rank": 63
         },
         {
+          "id": "11620",
+          "name": "Rome Odunze",
+          "pos": "WR",
+          "team": "CHI",
+          "age": 24,
+          "exp": 2,
+          "injury": null,
+          "rank": 65
+        },
+        {
           "id": "6804",
           "name": "Jordan Love",
           "pos": "QB",
@@ -2728,20 +2728,20 @@
           "rank": 66
         },
         {
-          "id": "11792",
-          "name": "Will Reichard",
+          "id": "1433",
+          "name": "Brandon McManus",
           "pos": "K",
-          "team": "MIN",
-          "age": 25,
-          "exp": 2,
+          "team": "LAR",
+          "age": 35,
+          "exp": 13,
           "injury": null,
-          "rank": 171
+          "rank": 674
         },
         {
-          "id": "WAS",
-          "name": "Washington Commanders",
+          "id": "DET",
+          "name": "Detroit Lions",
           "pos": "DEF",
-          "team": "WAS",
+          "team": "DET",
           "age": null,
           "exp": null,
           "injury": null,
@@ -2760,14 +2760,14 @@
           "rank": 7
         },
         {
-          "id": "11620",
-          "name": "Rome Odunze",
+          "id": "7526",
+          "name": "Jaylen Waddle",
           "pos": "WR",
-          "team": "CHI",
-          "age": 24,
-          "exp": 2,
+          "team": "DEN",
+          "age": 28,
+          "exp": 5,
           "injury": null,
-          "rank": 65
+          "rank": 42
         },
         {
           "id": "1466",
@@ -2868,9 +2868,9 @@
         "11620",
         "11630",
         "11632",
-        "11792",
         "12474",
         "12508",
+        "1433",
         "1466",
         "3198",
         "3214",
@@ -2885,7 +2885,7 @@
         "8148",
         "9501",
         "9511",
-        "WAS"
+        "DET"
       ],
       "profile": {
         "size": 22,
@@ -2897,8 +2897,8 @@
           "K": 1,
           "DEF": 1
         },
-        "average_age": 27.0,
-        "age_25_and_under": 11
+        "average_age": 27.5,
+        "age_25_and_under": 10
       }
     },
     {
@@ -3014,7 +3014,7 @@
           "team": "MIA",
           "age": 22,
           "exp": 1,
-          "injury": "Questionable",
+          "injury": null,
           "rank": 385
         },
         {
@@ -3432,7 +3432,7 @@
           "team": "PIT",
           "age": 28,
           "exp": 5,
-          "injury": null,
+          "injury": "Questionable",
           "rank": 230
         },
         {
@@ -3586,7 +3586,7 @@
           "team": "BUF",
           "age": 27,
           "exp": 4,
-          "injury": null,
+          "injury": "Questionable",
           "rank": 5
         },
         {
@@ -3650,16 +3650,6 @@
           "rank": 77
         },
         {
-          "id": "5022",
-          "name": "Dallas Goedert",
-          "pos": "TE",
-          "team": "PHI",
-          "age": 31,
-          "exp": 8,
-          "injury": "Doubtful",
-          "rank": 94
-        },
-        {
           "id": "11539",
           "name": "Jake Bates",
           "pos": "K",
@@ -3668,6 +3658,16 @@
           "exp": 3,
           "injury": null,
           "rank": 148
+        },
+        {
+          "id": "3271",
+          "name": "Tyler Higbee",
+          "pos": "TE",
+          "team": "LAR",
+          "age": 33,
+          "exp": 10,
+          "injury": null,
+          "rank": 652
         },
         {
           "id": "PHI",
@@ -3708,8 +3708,18 @@
           "team": "LAR",
           "age": 38,
           "exp": 17,
-          "injury": null,
+          "injury": "Questionable",
           "rank": 65
+        },
+        {
+          "id": "5022",
+          "name": "Dallas Goedert",
+          "pos": "TE",
+          "team": "PHI",
+          "age": 31,
+          "exp": 8,
+          "injury": "Doubtful",
+          "rank": 94
         },
         {
           "id": "5012",
@@ -3728,7 +3738,7 @@
           "team": "PIT",
           "age": 29,
           "exp": 6,
-          "injury": null,
+          "injury": "Questionable",
           "rank": 107
         },
         {
@@ -3770,16 +3780,6 @@
           "exp": 7,
           "injury": null,
           "rank": 239
-        },
-        {
-          "id": "IND",
-          "name": "Indianapolis Colts",
-          "pos": "DEF",
-          "team": "IND",
-          "age": null,
-          "exp": null,
-          "injury": null,
-          "rank": 1000000000
         }
       ],
       "taxi": [],
@@ -3812,6 +3812,7 @@
         "13281",
         "13311",
         "2216",
+        "3271",
         "4137",
         "421",
         "4866",
@@ -3827,7 +3828,6 @@
         "7594",
         "8138",
         "9508",
-        "IND",
         "PHI"
       ],
       "profile": {
@@ -3836,11 +3836,11 @@
           "QB": 3,
           "RB": 6,
           "WR": 7,
-          "TE": 3,
+          "TE": 4,
           "K": 2,
-          "DEF": 2
+          "DEF": 1
         },
-        "average_age": 28.3,
+        "average_age": 28.5,
         "age_25_and_under": 5
       }
     },
@@ -4039,7 +4039,7 @@
           "team": "TEN",
           "age": 24,
           "exp": 1,
-          "injury": "Questionable",
+          "injury": "Out",
           "rank": 175
         },
         {
@@ -4293,18 +4293,18 @@
           "team": "PIT",
           "age": 28,
           "exp": 7,
-          "injury": null,
+          "injury": "Questionable",
           "rank": 73
         },
         {
-          "id": "7567",
-          "name": "Kenny Gainwell",
+          "id": "11583",
+          "name": "Jonathon Brooks",
           "pos": "RB",
-          "team": "TB",
-          "age": 27,
-          "exp": 5,
-          "injury": "IR",
-          "rank": 86
+          "team": "CAR",
+          "age": 23,
+          "exp": 2,
+          "injury": null,
+          "rank": 88
         },
         {
           "id": "12545",
@@ -4411,14 +4411,14 @@
           "rank": 46
         },
         {
-          "id": "11583",
-          "name": "Jonathon Brooks",
+          "id": "7567",
+          "name": "Kenny Gainwell",
           "pos": "RB",
-          "team": "CAR",
-          "age": 23,
-          "exp": 2,
-          "injury": null,
-          "rank": 88
+          "team": "TB",
+          "age": 27,
+          "exp": 5,
+          "injury": "IR",
+          "rank": 86
         },
         {
           "id": "8126",
@@ -4787,7 +4787,7 @@
           "team": "CIN",
           "age": 29,
           "exp": 6,
-          "injury": "Questionable",
+          "injury": null,
           "rank": 15
         },
         {
@@ -4923,6 +4923,16 @@
           "rank": 44
         },
         {
+          "id": "12489",
+          "name": "RJ Harvey",
+          "pos": "RB",
+          "team": "DEN",
+          "age": 25,
+          "exp": 1,
+          "injury": "IR",
+          "rank": 56
+        },
+        {
           "id": "9484",
           "name": "Tucker Kraft",
           "pos": "TE",
@@ -4981,16 +4991,6 @@
           "exp": 13,
           "injury": null,
           "rank": 180
-        },
-        {
-          "id": "9486",
-          "name": "Dontayvion Wicks",
-          "pos": "WR",
-          "team": "PHI",
-          "age": 25,
-          "exp": 3,
-          "injury": "IR",
-          "rank": 203
         }
       ],
       "taxi": [
@@ -5006,16 +5006,6 @@
         }
       ],
       "reserve": [
-        {
-          "id": "12489",
-          "name": "RJ Harvey",
-          "pos": "RB",
-          "team": "DEN",
-          "age": 25,
-          "exp": 1,
-          "injury": "IR",
-          "rank": 56
-        },
         {
           "id": "8161",
           "name": "Malik Willis",
@@ -5035,6 +5025,16 @@
           "exp": 3,
           "injury": "IR",
           "rank": 147
+        },
+        {
+          "id": "9486",
+          "name": "Dontayvion Wicks",
+          "pos": "WR",
+          "team": "PHI",
+          "age": 25,
+          "exp": 3,
+          "injury": "IR",
+          "rank": 203
         }
       ],
       "player_ids": [
@@ -5191,7 +5191,7 @@
           "team": "MIA",
           "age": 22,
           "exp": 1,
-          "injury": "Questionable",
+          "injury": null,
           "rank": 385
         },
         {
@@ -5449,16 +5449,6 @@
           "rank": 39
         },
         {
-          "id": "7526",
-          "name": "Jaylen Waddle",
-          "pos": "WR",
-          "team": "DEN",
-          "age": 28,
-          "exp": 5,
-          "injury": null,
-          "rank": 42
-        },
-        {
           "id": "8148",
           "name": "Jameson Williams",
           "pos": "WR",
@@ -5489,6 +5479,16 @@
           "rank": 63
         },
         {
+          "id": "11620",
+          "name": "Rome Odunze",
+          "pos": "WR",
+          "team": "CHI",
+          "age": 24,
+          "exp": 2,
+          "injury": null,
+          "rank": 65
+        },
+        {
           "id": "6804",
           "name": "Jordan Love",
           "pos": "QB",
@@ -5499,20 +5499,20 @@
           "rank": 66
         },
         {
-          "id": "11792",
-          "name": "Will Reichard",
+          "id": "1433",
+          "name": "Brandon McManus",
           "pos": "K",
-          "team": "MIN",
-          "age": 25,
-          "exp": 2,
+          "team": "LAR",
+          "age": 35,
+          "exp": 13,
           "injury": null,
-          "rank": 171
+          "rank": 674
         },
         {
-          "id": "WAS",
-          "name": "Washington Commanders",
+          "id": "DET",
+          "name": "Detroit Lions",
           "pos": "DEF",
-          "team": "WAS",
+          "team": "DET",
           "age": null,
           "exp": null,
           "injury": null,
@@ -5531,14 +5531,14 @@
           "rank": 7
         },
         {
-          "id": "11620",
-          "name": "Rome Odunze",
+          "id": "7526",
+          "name": "Jaylen Waddle",
           "pos": "WR",
-          "team": "CHI",
-          "age": 24,
-          "exp": 2,
+          "team": "DEN",
+          "age": 28,
+          "exp": 5,
           "injury": null,
-          "rank": 65
+          "rank": 42
         },
         {
           "id": "1466",
@@ -5639,9 +5639,9 @@
         "11620",
         "11630",
         "11632",
-        "11792",
         "12474",
         "12508",
+        "1433",
         "1466",
         "3198",
         "3214",
@@ -5656,7 +5656,7 @@
         "8148",
         "9501",
         "9511",
-        "WAS"
+        "DET"
       ],
       "profile": {
         "size": 22,
@@ -5668,8 +5668,8 @@
           "K": 1,
           "DEF": 1
         },
-        "average_age": 27.0,
-        "age_25_and_under": 11
+        "average_age": 27.5,
+        "age_25_and_under": 10
       }
     },
     {
@@ -5919,7 +5919,7 @@
           "team": "LAR",
           "age": 23,
           "exp": 0,
-          "injury": null,
+          "injury": "Out",
           "rank": 242
         },
         {
@@ -5929,7 +5929,7 @@
           "team": "ARI",
           "age": 24,
           "exp": 0,
-          "injury": "Doubtful",
+          "injury": "Out",
           "rank": 287
         }
       ],
@@ -6035,14 +6035,14 @@
           "rank": 7
         },
         {
-          "id": "12527",
-          "name": "Ashton Jeanty",
+          "id": "13286",
+          "name": "Jadarian Price",
           "pos": "RB",
-          "team": "LV",
+          "team": "SEA",
           "age": 23,
-          "exp": 1,
-          "injury": null,
-          "rank": 12
+          "exp": 0,
+          "injury": "Questionable",
+          "rank": 52
         },
         {
           "id": "10236",
@@ -6065,6 +6065,16 @@
           "rank": 91
         },
         {
+          "id": "4943",
+          "name": "Sam Darnold",
+          "pos": "QB",
+          "team": "SEA",
+          "age": 29,
+          "exp": 8,
+          "injury": null,
+          "rank": 92
+        },
+        {
           "id": "12499",
           "name": "Elic Ayomanor",
           "pos": "WR",
@@ -6081,7 +6091,7 @@
           "team": "SEA",
           "age": 33,
           "exp": 9,
-          "injury": null,
+          "injury": "Questionable",
           "rank": 196
         },
         {
@@ -6103,16 +6113,6 @@
           "exp": 8,
           "injury": null,
           "rank": 396
-        },
-        {
-          "id": "9229",
-          "name": "Anthony Richardson Sr.",
-          "pos": "QB",
-          "team": "IND",
-          "age": 24,
-          "exp": 3,
-          "injury": null,
-          "rank": 473
         },
         {
           "id": "11557",
@@ -6137,14 +6137,14 @@
       ],
       "bench": [
         {
-          "id": "13286",
-          "name": "Jadarian Price",
+          "id": "12527",
+          "name": "Ashton Jeanty",
           "pos": "RB",
-          "team": "SEA",
+          "team": "LV",
           "age": 23,
-          "exp": 0,
+          "exp": 1,
           "injury": null,
-          "rank": 52
+          "rank": 12
         },
         {
           "id": "7553",
@@ -6177,16 +6177,6 @@
           "rank": 89
         },
         {
-          "id": "4943",
-          "name": "Sam Darnold",
-          "pos": "QB",
-          "team": "SEA",
-          "age": 29,
-          "exp": 8,
-          "injury": null,
-          "rank": 92
-        },
-        {
           "id": "7002",
           "name": "Juwan Johnson",
           "pos": "TE",
@@ -6205,6 +6195,16 @@
           "exp": 1,
           "injury": null,
           "rank": 104
+        },
+        {
+          "id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "pos": "RB",
+          "team": "JAX",
+          "age": 27,
+          "exp": 3,
+          "injury": null,
+          "rank": 125
         },
         {
           "id": "13276",
@@ -6227,6 +6227,16 @@
           "rank": 454
         },
         {
+          "id": "9229",
+          "name": "Anthony Richardson Sr.",
+          "pos": "QB",
+          "team": "IND",
+          "age": 24,
+          "exp": 3,
+          "injury": null,
+          "rank": 473
+        },
+        {
           "id": "6451",
           "name": "Stephen Carlson",
           "pos": "TE",
@@ -6238,16 +6248,6 @@
         }
       ],
       "taxi": [
-        {
-          "id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "pos": "RB",
-          "team": "JAX",
-          "age": 27,
-          "exp": 3,
-          "injury": null,
-          "rank": 125
-        },
         {
           "id": "7090",
           "name": "Darnell Mooney",
@@ -6904,15 +6904,15 @@
         {
           "roster_id": 7,
           "team_name": "Lola is the Boss",
-          "points": 0
+          "points": 5.3
         },
         {
           "roster_id": 9,
           "team_name": "Too Rough on the Rope",
-          "points": 0
+          "points": 21.2
         }
       ],
-      "any_points": false
+      "any_points": true
     },
     {
       "matchup_id": 2,
@@ -6920,7 +6920,7 @@
         {
           "roster_id": 3,
           "team_name": "The Cute Boys",
-          "points": 0
+          "points": 16.6
         },
         {
           "roster_id": 10,
@@ -6928,7 +6928,7 @@
           "points": 0
         }
       ],
-      "any_points": false
+      "any_points": true
     },
     {
       "matchup_id": 3,
@@ -6952,7 +6952,7 @@
         {
           "roster_id": 4,
           "team_name": "Huge Nuts, Tiny Penix",
-          "points": 0
+          "points": 23.2
         },
         {
           "roster_id": 5,
@@ -6960,7 +6960,7 @@
           "points": 0
         }
       ],
-      "any_points": false
+      "any_points": true
     },
     {
       "matchup_id": 5,
@@ -6980,6 +6980,30 @@
     }
   ],
   "transactions": [
+    {
+      "type": "free_agent",
+      "when": 1796317431947,
+      "roster_ids": [
+        9
+      ],
+      "summary": "Too Rough on the Rope added Brandon McManus; dropped Will Reichard"
+    },
+    {
+      "type": "free_agent",
+      "when": 1796317401258,
+      "roster_ids": [
+        9
+      ],
+      "summary": "Too Rough on the Rope added Detroit Lions; dropped Washington Commanders"
+    },
+    {
+      "type": "free_agent",
+      "when": 1796317366742,
+      "roster_ids": [
+        7
+      ],
+      "summary": "Lola is the Boss added Tyler Higbee; dropped Indianapolis Colts"
+    },
     {
       "type": "free_agent",
       "when": 1796275313087,
@@ -7325,7 +7349,7 @@
         "team": "KC",
         "age": 24,
         "exp": 0,
-        "injury": null,
+        "injury": "Out",
         "rank": 515
       },
       {
@@ -7559,16 +7583,6 @@
         "rank": 618
       },
       {
-        "id": "11065",
-        "name": "Adrian Martinez",
-        "pos": "QB",
-        "team": "SEA",
-        "age": 26,
-        "exp": 3,
-        "injury": null,
-        "rank": 632
-      },
-      {
         "id": "3161",
         "name": "Carson Wentz",
         "pos": "QB",
@@ -7757,19 +7771,19 @@
         "exp": 1,
         "injury": null,
         "rank": 673
+      },
+      {
+        "id": "13314",
+        "name": "Luke Altmyer",
+        "pos": "QB",
+        "team": "DET",
+        "age": 24,
+        "exp": 0,
+        "injury": null,
+        "rank": 673
       }
     ],
     "RB": [
-      {
-        "id": "6806",
-        "name": "J.K. Dobbins",
-        "pos": "RB",
-        "team": "DEN",
-        "age": 27,
-        "exp": 6,
-        "injury": null,
-        "rank": 68
-      },
       {
         "id": "11655",
         "name": "Tyrone Tracy Jr.",
@@ -7899,6 +7913,16 @@
         "exp": 1,
         "injury": "IR",
         "rank": 182
+      },
+      {
+        "id": "12457",
+        "name": "Jaydon Blue",
+        "pos": "RB",
+        "team": "PHI",
+        "age": 22,
+        "exp": 1,
+        "injury": null,
+        "rank": 189
       },
       {
         "id": "11579",
@@ -8691,23 +8715,13 @@
         "rank": 666
       },
       {
-        "id": "13923",
-        "name": "Joshua Pitsenberger",
-        "pos": "RB",
-        "team": "HOU",
-        "age": 23,
-        "exp": 0,
-        "injury": null,
-        "rank": 669
-      },
-      {
         "id": "8122",
         "name": "Zonovan Knight",
         "pos": "RB",
         "team": "ARI",
         "age": 25,
         "exp": 4,
-        "injury": "Doubtful",
+        "injury": "Out",
         "rank": 669
       },
       {
@@ -8759,6 +8773,16 @@
         "exp": 0,
         "injury": null,
         "rank": 679
+      },
+      {
+        "id": "8181",
+        "name": "Connor Heyward",
+        "pos": "RB",
+        "team": "LV",
+        "age": 27,
+        "exp": 4,
+        "injury": null,
+        "rank": 681
       }
     ],
     "WR": [
@@ -8869,7 +8893,7 @@
         "team": "ATL",
         "age": 22,
         "exp": 0,
-        "injury": null,
+        "injury": "Questionable",
         "rank": 185
       },
       {
@@ -9169,7 +9193,7 @@
         "team": "DAL",
         "age": 30,
         "exp": 4,
-        "injury": null,
+        "injury": "Questionable",
         "rank": 445
       },
       {
@@ -9991,7 +10015,7 @@
         "team": "CAR",
         "age": 34,
         "exp": 11,
-        "injury": "Questionable",
+        "injury": null,
         "rank": 355
       },
       {
@@ -10423,7 +10447,7 @@
         "team": "KC",
         "age": 31,
         "exp": 9,
-        "injury": null,
+        "injury": "Out",
         "rank": 155
       },
       {
@@ -10435,6 +10459,16 @@
         "exp": 1,
         "injury": null,
         "rank": 157
+      },
+      {
+        "id": "11792",
+        "name": "Will Reichard",
+        "pos": "K",
+        "team": "MIN",
+        "age": 25,
+        "exp": 2,
+        "injury": null,
+        "rank": 171
       },
       {
         "id": "5189",
@@ -10597,16 +10631,6 @@
         "rank": 669
       },
       {
-        "id": "1433",
-        "name": "Brandon McManus",
-        "pos": "K",
-        "team": "LAR",
-        "age": 35,
-        "exp": 13,
-        "injury": null,
-        "rank": 674
-      },
-      {
         "id": "11058",
         "name": "Blake Grupe",
         "pos": "K",
@@ -10689,20 +10713,20 @@
         "rank": 1000000000
       },
       {
-        "id": "DET",
-        "name": "Detroit Lions",
+        "id": "HOU",
+        "name": "Houston Texans",
         "pos": "DEF",
-        "team": "DET",
+        "team": "HOU",
         "age": null,
         "exp": null,
         "injury": null,
         "rank": 1000000000
       },
       {
-        "id": "HOU",
-        "name": "Houston Texans",
+        "id": "IND",
+        "name": "Indianapolis Colts",
         "pos": "DEF",
-        "team": "HOU",
+        "team": "IND",
         "age": null,
         "exp": null,
         "injury": null,
@@ -10827,22 +10851,32 @@
         "exp": null,
         "injury": null,
         "rank": 1000000000
+      },
+      {
+        "id": "WAS",
+        "name": "Washington Commanders",
+        "pos": "DEF",
+        "team": "WAS",
+        "age": null,
+        "exp": null,
+        "injury": null,
+        "rank": 1000000000
       }
     ]
   },
   "trending": {
     "adds": [
       {
-        "id": "13322",
-        "name": "Sam Roush",
-        "pos": "TE",
-        "team": "CHI",
-        "age": 23,
-        "exp": 0,
+        "id": "9506",
+        "name": "Sean Tucker",
+        "pos": "RB",
+        "team": "TB",
+        "age": 25,
+        "exp": 3,
         "injury": null,
-        "rank": 630,
-        "count": 684061,
-        "rostered_in_league": true
+        "rank": 155,
+        "count": 723150,
+        "rostered_in_league": false
       },
       {
         "id": "1433",
@@ -10853,56 +10887,20 @@
         "exp": 13,
         "injury": null,
         "rank": 674,
-        "count": 422456,
-        "rostered_in_league": false
+        "count": 275576,
+        "rostered_in_league": true
       },
       {
-        "id": "13285",
-        "name": "Malachi Fields",
-        "pos": "WR",
-        "team": "NYG",
+        "id": "13322",
+        "name": "Sam Roush",
+        "pos": "TE",
+        "team": "CHI",
         "age": 23,
         "exp": 0,
         "injury": null,
-        "rank": 201,
-        "count": 355440,
+        "rank": 630,
+        "count": 263249,
         "rostered_in_league": true
-      },
-      {
-        "id": "12540",
-        "name": "Chimere Dike",
-        "pos": "WR",
-        "team": "TEN",
-        "age": 24,
-        "exp": 1,
-        "injury": "Questionable",
-        "rank": 175,
-        "count": 353754,
-        "rostered_in_league": true
-      },
-      {
-        "id": "9506",
-        "name": "Sean Tucker",
-        "pos": "RB",
-        "team": "TB",
-        "age": 25,
-        "exp": 3,
-        "injury": null,
-        "rank": 155,
-        "count": 331623,
-        "rostered_in_league": false
-      },
-      {
-        "id": "11562",
-        "name": "Spencer Rattler",
-        "pos": "QB",
-        "team": "NO",
-        "age": 26,
-        "exp": 2,
-        "injury": null,
-        "rank": 686,
-        "count": 326648,
-        "rostered_in_league": false
       },
       {
         "id": "11603",
@@ -10913,7 +10911,19 @@
         "exp": 2,
         "injury": null,
         "rank": 126,
-        "count": 297612,
+        "count": 214830,
+        "rostered_in_league": true
+      },
+      {
+        "id": "13285",
+        "name": "Malachi Fields",
+        "pos": "WR",
+        "team": "NYG",
+        "age": 23,
+        "exp": 0,
+        "injury": null,
+        "rank": 201,
+        "count": 169875,
         "rostered_in_league": true
       },
       {
@@ -10925,55 +10935,19 @@
         "exp": 14,
         "injury": null,
         "rank": 660,
-        "count": 276312,
+        "count": 166188,
         "rostered_in_league": false
       },
       {
-        "id": "6783",
-        "name": "Jerry Jeudy",
-        "pos": "WR",
-        "team": "CLE",
-        "age": 27,
-        "exp": 6,
-        "injury": "Questionable",
-        "rank": 160,
-        "count": 250218,
-        "rostered_in_league": true
-      },
-      {
-        "id": "TB",
-        "name": "Tampa Bay Buccaneers",
+        "id": "DET",
+        "name": "Detroit Lions",
         "pos": "DEF",
-        "team": "TB",
+        "team": "DET",
         "age": null,
         "exp": null,
         "injury": null,
         "rank": 1000000000,
-        "count": 235805,
-        "rostered_in_league": true
-      },
-      {
-        "id": "12524",
-        "name": "Shedeur Sanders",
-        "pos": "QB",
-        "team": "CLE",
-        "age": 24,
-        "exp": 1,
-        "injury": null,
-        "rank": 227,
-        "count": 232408,
-        "rostered_in_league": false
-      },
-      {
-        "id": "11557",
-        "name": "Joe Milton",
-        "pos": "QB",
-        "team": "PHI",
-        "age": 26,
-        "exp": 2,
-        "injury": null,
-        "rank": 503,
-        "count": 229476,
+        "count": 151605,
         "rostered_in_league": true
       },
       {
@@ -10985,8 +10959,20 @@
         "exp": 1,
         "injury": null,
         "rank": 678,
-        "count": 211482,
+        "count": 146079,
         "rostered_in_league": false
+      },
+      {
+        "id": "12540",
+        "name": "Chimere Dike",
+        "pos": "WR",
+        "team": "TEN",
+        "age": 24,
+        "exp": 1,
+        "injury": "Out",
+        "rank": 175,
+        "count": 134073,
+        "rostered_in_league": true
       },
       {
         "id": "7553",
@@ -10997,20 +10983,44 @@
         "exp": 5,
         "injury": null,
         "rank": 67,
-        "count": 209468,
+        "count": 132923,
         "rostered_in_league": true
       },
       {
-        "id": "DET",
-        "name": "Detroit Lions",
+        "id": "TB",
+        "name": "Tampa Bay Buccaneers",
         "pos": "DEF",
-        "team": "DET",
+        "team": "TB",
         "age": null,
         "exp": null,
         "injury": null,
         "rank": 1000000000,
-        "count": 184329,
-        "rostered_in_league": false
+        "count": 127625,
+        "rostered_in_league": true
+      },
+      {
+        "id": "6650",
+        "name": "Chase McLaughlin",
+        "pos": "K",
+        "team": "TB",
+        "age": 30,
+        "exp": 7,
+        "injury": null,
+        "rank": 199,
+        "count": 121640,
+        "rostered_in_league": true
+      },
+      {
+        "id": "11557",
+        "name": "Joe Milton",
+        "pos": "QB",
+        "team": "PHI",
+        "age": 26,
+        "exp": 2,
+        "injury": null,
+        "rank": 503,
+        "count": 119716,
+        "rostered_in_league": true
       },
       {
         "id": "8135",
@@ -11021,20 +11031,20 @@
         "exp": 4,
         "injury": "Questionable",
         "rank": 679,
-        "count": 182931,
+        "count": 117894,
         "rostered_in_league": false
       },
       {
-        "id": "4943",
-        "name": "Sam Darnold",
-        "pos": "QB",
-        "team": "SEA",
-        "age": 29,
-        "exp": 8,
+        "id": "WAS",
+        "name": "Washington Commanders",
+        "pos": "DEF",
+        "team": "WAS",
+        "age": null,
+        "exp": null,
         "injury": null,
-        "rank": 92,
-        "count": 178494,
-        "rostered_in_league": true
+        "rank": 1000000000,
+        "count": 115927,
+        "rostered_in_league": false
       },
       {
         "id": "4039",
@@ -11043,21 +11053,21 @@
         "team": "SEA",
         "age": 33,
         "exp": 9,
-        "injury": null,
+        "injury": "Questionable",
         "rank": 196,
-        "count": 173310,
+        "count": 111228,
         "rostered_in_league": true
       },
       {
-        "id": "12533",
-        "name": "Jacory Croskey-Merritt",
-        "pos": "RB",
-        "team": "WAS",
-        "age": 25,
-        "exp": 1,
+        "id": "13545",
+        "name": "Trey Smack",
+        "pos": "K",
+        "team": "GB",
+        "age": 23,
+        "exp": 0,
         "injury": null,
-        "rank": 95,
-        "count": 166095,
+        "rank": 194,
+        "count": 109076,
         "rostered_in_league": true
       },
       {
@@ -11069,19 +11079,79 @@
         "exp": 2,
         "injury": null,
         "rank": 209,
-        "count": 144907,
+        "count": 106743,
         "rostered_in_league": true
       },
       {
-        "id": "9756",
-        "name": "Jordan Addison",
-        "pos": "WR",
-        "team": "MIN",
+        "id": "11562",
+        "name": "Spencer Rattler",
+        "pos": "QB",
+        "team": "NO",
+        "age": 26,
+        "exp": 2,
+        "injury": null,
+        "rank": 686,
+        "count": 95288,
+        "rostered_in_league": false
+      },
+      {
+        "id": "3271",
+        "name": "Tyler Higbee",
+        "pos": "TE",
+        "team": "LAR",
+        "age": 33,
+        "exp": 10,
+        "injury": null,
+        "rank": 652,
+        "count": 94986,
+        "rostered_in_league": true
+      },
+      {
+        "id": "12524",
+        "name": "Shedeur Sanders",
+        "pos": "QB",
+        "team": "CLE",
         "age": 24,
-        "exp": 3,
-        "injury": "Questionable",
-        "rank": 99,
-        "count": 122436,
+        "exp": 1,
+        "injury": null,
+        "rank": 227,
+        "count": 91584,
+        "rostered_in_league": false
+      },
+      {
+        "id": "12533",
+        "name": "Jacory Croskey-Merritt",
+        "pos": "RB",
+        "team": "WAS",
+        "age": 25,
+        "exp": 1,
+        "injury": null,
+        "rank": 95,
+        "count": 90468,
+        "rostered_in_league": true
+      },
+      {
+        "id": "4943",
+        "name": "Sam Darnold",
+        "pos": "QB",
+        "team": "SEA",
+        "age": 29,
+        "exp": 8,
+        "injury": null,
+        "rank": 92,
+        "count": 85524,
+        "rostered_in_league": true
+      },
+      {
+        "id": "12489",
+        "name": "RJ Harvey",
+        "pos": "RB",
+        "team": "DEN",
+        "age": 25,
+        "exp": 1,
+        "injury": "IR",
+        "rank": 56,
+        "count": 79968,
         "rostered_in_league": true
       },
       {
@@ -11093,69 +11163,21 @@
         "exp": 5,
         "injury": null,
         "rank": 427,
-        "count": 116608,
+        "count": 73920,
         "rostered_in_league": false
-      },
-      {
-        "id": "13968",
-        "name": "Drew Stevens",
-        "pos": "K",
-        "team": "WAS",
-        "age": 22,
-        "exp": 0,
-        "injury": null,
-        "rank": 630,
-        "count": 115168,
-        "rostered_in_league": true
-      },
-      {
-        "id": "WAS",
-        "name": "Washington Commanders",
-        "pos": "DEF",
-        "team": "WAS",
-        "age": null,
-        "exp": null,
-        "injury": null,
-        "rank": 1000000000,
-        "count": 109767,
-        "rostered_in_league": true
-      },
-      {
-        "id": "13394",
-        "name": "Josh Cameron",
-        "pos": "WR",
-        "team": "JAX",
-        "age": 23,
-        "exp": 0,
-        "injury": null,
-        "rank": 656,
-        "count": 108996,
-        "rostered_in_league": true
       }
     ],
     "drops": [
       {
-        "id": "12545",
-        "name": "Tyler Shough",
-        "pos": "QB",
-        "team": "NO",
-        "age": 27,
+        "id": "12540",
+        "name": "Chimere Dike",
+        "pos": "WR",
+        "team": "TEN",
+        "age": 24,
         "exp": 1,
         "injury": "Out",
-        "rank": 88,
-        "count": 399888,
-        "rostered_in_league": true
-      },
-      {
-        "id": "11610",
-        "name": "Malik Washington",
-        "pos": "WR",
-        "team": "MIA",
-        "age": 25,
-        "exp": 2,
-        "injury": "IR",
-        "rank": 177,
-        "count": 332064,
+        "rank": 175,
+        "count": 240381,
         "rostered_in_league": true
       },
       {
@@ -11167,7 +11189,55 @@
         "exp": 5,
         "injury": "IR",
         "rank": 86,
-        "count": 330400,
+        "count": 185144,
+        "rostered_in_league": true
+      },
+      {
+        "id": "11610",
+        "name": "Malik Washington",
+        "pos": "WR",
+        "team": "MIA",
+        "age": 25,
+        "exp": 2,
+        "injury": "IR",
+        "rank": 177,
+        "count": 175424,
+        "rostered_in_league": true
+      },
+      {
+        "id": "6083",
+        "name": "Matt Gay",
+        "pos": "K",
+        "team": "LV",
+        "age": 32,
+        "exp": 7,
+        "injury": null,
+        "rank": 239,
+        "count": 170950,
+        "rostered_in_league": true
+      },
+      {
+        "id": "12545",
+        "name": "Tyler Shough",
+        "pos": "QB",
+        "team": "NO",
+        "age": 27,
+        "exp": 1,
+        "injury": "Out",
+        "rank": 88,
+        "count": 163656,
+        "rostered_in_league": true
+      },
+      {
+        "id": "9482",
+        "name": "Michael Mayer",
+        "pos": "TE",
+        "team": "LV",
+        "age": 25,
+        "exp": 3,
+        "injury": null,
+        "rank": 418,
+        "count": 162846,
         "rostered_in_league": true
       },
       {
@@ -11179,7 +11249,7 @@
         "exp": 9,
         "injury": "IR",
         "rank": 291,
-        "count": 314328,
+        "count": 155360,
         "rostered_in_league": true
       },
       {
@@ -11191,20 +11261,8 @@
         "exp": null,
         "injury": null,
         "rank": 1000000000,
-        "count": 288564,
+        "count": 135882,
         "rostered_in_league": false
-      },
-      {
-        "id": "9482",
-        "name": "Michael Mayer",
-        "pos": "TE",
-        "team": "LV",
-        "age": 25,
-        "exp": 3,
-        "injury": null,
-        "rank": 418,
-        "count": 259713,
-        "rostered_in_league": true
       },
       {
         "id": "11783",
@@ -11215,43 +11273,7 @@
         "exp": 2,
         "injury": null,
         "rank": 199,
-        "count": 252976,
-        "rostered_in_league": true
-      },
-      {
-        "id": "WAS",
-        "name": "Washington Commanders",
-        "pos": "DEF",
-        "team": "WAS",
-        "age": null,
-        "exp": null,
-        "injury": null,
-        "rank": 1000000000,
-        "count": 238378,
-        "rostered_in_league": true
-      },
-      {
-        "id": "2505",
-        "name": "Darren Waller",
-        "pos": "TE",
-        "team": "CAR",
-        "age": 34,
-        "exp": 11,
-        "injury": "Questionable",
-        "rank": 355,
-        "count": 216621,
-        "rostered_in_league": false
-      },
-      {
-        "id": "6083",
-        "name": "Matt Gay",
-        "pos": "K",
-        "team": "LV",
-        "age": 32,
-        "exp": 7,
-        "injury": null,
-        "rank": 239,
-        "count": 213375,
+        "count": 123576,
         "rostered_in_league": true
       },
       {
@@ -11263,31 +11285,7 @@
         "exp": 8,
         "injury": null,
         "rank": 582,
-        "count": 208115,
-        "rostered_in_league": false
-      },
-      {
-        "id": "10218",
-        "name": "Xavier Hutchinson",
-        "pos": "WR",
-        "team": "HOU",
-        "age": 26,
-        "exp": 3,
-        "injury": null,
-        "rank": 679,
-        "count": 202349,
-        "rostered_in_league": true
-      },
-      {
-        "id": "NYG",
-        "name": "New York Giants",
-        "pos": "DEF",
-        "team": "NYG",
-        "age": null,
-        "exp": null,
-        "injury": null,
-        "rank": 1000000000,
-        "count": 192568,
+        "count": 120495,
         "rostered_in_league": false
       },
       {
@@ -11299,19 +11297,19 @@
         "exp": 8,
         "injury": null,
         "rank": 96,
-        "count": 185589,
+        "count": 108603,
         "rostered_in_league": true
       },
       {
-        "id": "CLE",
-        "name": "Cleveland Browns",
-        "pos": "DEF",
-        "team": "CLE",
-        "age": null,
-        "exp": null,
+        "id": "2505",
+        "name": "Darren Waller",
+        "pos": "TE",
+        "team": "CAR",
+        "age": 34,
+        "exp": 11,
         "injury": null,
-        "rank": 1000000000,
-        "count": 183071,
+        "rank": 355,
+        "count": 108108,
         "rostered_in_league": false
       },
       {
@@ -11323,19 +11321,43 @@
         "exp": 9,
         "injury": null,
         "rank": 119,
-        "count": 158576,
+        "count": 95136,
         "rostered_in_league": true
       },
       {
-        "id": "NE",
-        "name": "New England Patriots",
+        "id": "10218",
+        "name": "Xavier Hutchinson",
+        "pos": "WR",
+        "team": "HOU",
+        "age": 26,
+        "exp": 3,
+        "injury": null,
+        "rank": 679,
+        "count": 89831,
+        "rostered_in_league": true
+      },
+      {
+        "id": "CLE",
+        "name": "Cleveland Browns",
         "pos": "DEF",
-        "team": "NE",
+        "team": "CLE",
         "age": null,
         "exp": null,
         "injury": null,
         "rank": 1000000000,
-        "count": 148274,
+        "count": 86786,
+        "rostered_in_league": false
+      },
+      {
+        "id": "WAS",
+        "name": "Washington Commanders",
+        "pos": "DEF",
+        "team": "WAS",
+        "age": null,
+        "exp": null,
+        "injury": null,
+        "rank": 1000000000,
+        "count": 86366,
         "rostered_in_league": false
       },
       {
@@ -11347,31 +11369,7 @@
         "exp": 7,
         "injury": null,
         "rank": 660,
-        "count": 121986,
-        "rostered_in_league": false
-      },
-      {
-        "id": "13276",
-        "name": "Omar Cooper Jr.",
-        "pos": "WR",
-        "team": "NYJ",
-        "age": 22,
-        "exp": 0,
-        "injury": "Out",
-        "rank": 151,
-        "count": 120032,
-        "rostered_in_league": true
-      },
-      {
-        "id": "12491",
-        "name": "Corey Kiner",
-        "pos": "RB",
-        "team": "NE",
-        "age": 24,
-        "exp": 1,
-        "injury": null,
-        "rank": 487,
-        "count": 119454,
+        "count": 83412,
         "rostered_in_league": false
       },
       {
@@ -11383,8 +11381,68 @@
         "exp": 3,
         "injury": "Questionable",
         "rank": 104,
-        "count": 112104,
+        "count": 80721,
         "rostered_in_league": true
+      },
+      {
+        "id": "NE",
+        "name": "New England Patriots",
+        "pos": "DEF",
+        "team": "NE",
+        "age": null,
+        "exp": null,
+        "injury": null,
+        "rank": 1000000000,
+        "count": 78449,
+        "rostered_in_league": false
+      },
+      {
+        "id": "NYG",
+        "name": "New York Giants",
+        "pos": "DEF",
+        "team": "NYG",
+        "age": null,
+        "exp": null,
+        "injury": null,
+        "rank": 1000000000,
+        "count": 77872,
+        "rostered_in_league": false
+      },
+      {
+        "id": "13276",
+        "name": "Omar Cooper Jr.",
+        "pos": "WR",
+        "team": "NYJ",
+        "age": 22,
+        "exp": 0,
+        "injury": "Out",
+        "rank": 151,
+        "count": 72792,
+        "rostered_in_league": true
+      },
+      {
+        "id": "96",
+        "name": "Aaron Rodgers",
+        "pos": "QB",
+        "team": null,
+        "age": 42,
+        "exp": 21,
+        "injury": null,
+        "rank": 186,
+        "count": 66576,
+        "rostered_in_league": true
+      },
+      {
+        "id": "12491",
+        "name": "Corey Kiner",
+        "pos": "RB",
+        "team": "NE",
+        "age": 24,
+        "exp": 1,
+        "injury": null,
+        "rank": 487,
+        "count": 64824,
+        "rostered_in_league": false
       },
       {
         "id": "10213",
@@ -11395,43 +11453,19 @@
         "exp": 3,
         "injury": null,
         "rank": 184,
-        "count": 109032,
+        "count": 62892,
         "rostered_in_league": true
       },
       {
-        "id": "1373",
-        "name": "Geno Smith",
-        "pos": "QB",
-        "team": "NYJ",
-        "age": 36,
-        "exp": 13,
-        "injury": null,
-        "rank": 210,
-        "count": 102020,
-        "rostered_in_league": true
-      },
-      {
-        "id": "3271",
-        "name": "Tyler Higbee",
-        "pos": "TE",
-        "team": "LAR",
-        "age": 33,
-        "exp": 10,
-        "injury": null,
-        "rank": 652,
-        "count": 101412,
-        "rostered_in_league": false
-      },
-      {
-        "id": "13269",
-        "name": "Fernando Mendoza",
-        "pos": "QB",
-        "team": "LV",
-        "age": 23,
+        "id": "13424",
+        "name": "Seth McGowan",
+        "pos": "RB",
+        "team": "IND",
+        "age": 25,
         "exp": 0,
-        "injury": null,
-        "rank": 108,
-        "count": 100888,
+        "injury": "Out",
+        "rank": 375,
+        "count": 62712,
         "rostered_in_league": true
       }
     ]
