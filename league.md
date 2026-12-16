@@ -1,6 +1,6 @@
 # KingKings Fantasy Football — live league brief
 
-Generated **2026-12-15T06:47:23Z** (UTC). League id `1359238964875132928`.
+Generated **2026-12-16T04:23:41Z** (UTC). League id `1359238964875132928`.
 
 > **Read this first.** This is a live brief for a Sleeper dynasty fantasy football league. It is rebuilt from the Sleeper API every time this page is requested, so it is current as of the timestamp above and you do not need to fetch anything else to answer questions about this league. Answer only from what is written here. Every team and every rostered player in the league appears below, so if a player is not in this document, that player is not in this league — say so instead of guessing. Players are written as `<sleeper_id> <name>`. The **Reference** section at the end states plainly what this document does and does not cover.
 
@@ -43,7 +43,7 @@ blk_kick=2, bonus_pass_yd_300=3, bonus_pass_yd_400=4, bonus_rec_yd_100=1, bonus_
 | 7 | The Cute Boys | CuteBoys33 | 3 | 6-8-0 | 2252.3 | 2141.82 | 100 |
 | 8 | Limp Spankers | DavisMacLeod | 10 | 6-8-0 | 2017.12 | 2116.4 | 100 |
 | 9 | Huge Nuts, Tiny Penix | sambilletdeaux | 4 | 4-10-0 | 1821.4 | 2193.04 | 100 |
-| 10 | Time for Healing  | gregtate | 2 | 3-11-0 | 1709.9 | 2102.96 | 100 |
+| 10 | 2028 King Kings Champ | gregtate | 2 | 3-11-0 | 1709.9 | 2102.96 | 100 |
 
 `roster_id` is the join key Sleeper uses — its API identifies teams by that number rather than by name.
 
@@ -83,32 +83,32 @@ Lineup gaps: exactly 1 K with no backup; exactly 1 DEF with no backup.
 - **RB** (8)
   - 9224 Chase Brown (RB, CIN, 26yo)
   - 8228 Jaylen Warren (RB, PIT, 28yo)
-  - 12469 Dylan Sampson (RB, CLE, 22yo)
   - 11583 Jonathon Brooks (RB, CAR, 23yo)
   - 12533 Jacory Croskey-Merritt (RB, WAS, 25yo)
   - 13337 Emmett Johnson (RB, KC, 23yo, rookie)
   - 4035 Alvin Kamara (RB, NO, 31yo)
+  - 12469 Dylan Sampson (RB, CLE, 22yo)
   - 7567 Kenny Gainwell (RB, TB, 27yo) — IR [IR]
 - **WR** (9)
+  - 6786 CeeDee Lamb (WR, DAL, 27yo) — Questionable
   - 8167 Christian Watson (WR, GB, 27yo)
   - 13298 KC Concepcion Jr. (WR, CLE, 22yo, rookie)
   - 8134 Khalil Shakir (WR, BUF, 26yo)
-  - 6786 CeeDee Lamb (WR, DAL, 27yo) — Questionable
   - 5846 DK Metcalf (WR, PIT, 29yo)
   - 11624 Xavier Worthy (WR, KC, 23yo)
   - 11834 Devaughn Vele (WR, NO, 29yo)
   - 2133 Davante Adams (WR, LAR, 33yo) — IR [IR]
   - 8126 Wan'Dale Robinson (WR, TEN, 25yo) — IR [IR]
 - **TE** (3)
-  - 8210 Chig Okonkwo (TE, WAS, 27yo)
   - 8130 Trey McBride (TE, ARI, 27yo)
+  - 8210 Chig Okonkwo (TE, WAS, 27yo)
   - 13349 Eli Stowers (TE, PHI, 23yo, rookie) [taxi]
 - **K** (1)
   - 11792 Will Reichard (K, MIN, 25yo)
 - **DEF** (1)
   - CHI Chicago Bears (DEF, CHI)
 
-### Time for Healing  (roster_id 2, owner gregtate)
+### 2028 King Kings Champ (roster_id 2, owner gregtate)
 
 26 players · QB 5, RB 4, WR 9, TE 5, K 1, DEF 1, DB 1 · average age 26.3 · 9 aged 25 or under
 
@@ -173,18 +173,18 @@ Lineup gaps: exactly 1 K with no backup; exactly 1 DEF with no backup.
   - 13405 Kaytron Allen (RB, MIA, 23yo, rookie) [taxi]
 - **WR** (9)
   - 7569 Nico Collins (WR, HOU, 27yo)
-  - 7525 DeVonta Smith (WR, PHI, 28yo)
   - 8146 Garrett Wilson (WR, NYJ, 26yo)
-  - 9500 Josh Downs (WR, KC, 25yo)
+  - 7525 DeVonta Smith (WR, PHI, 28yo)
   - 4037 Chris Godwin Jr. (WR, TB, 30yo) — Out
   - 9754 Quentin Johnston (WR, LAC, 25yo)
+  - 9500 Josh Downs (WR, KC, 25yo)
   - 1479 Keenan Allen (WR, SF, 34yo)
   - 13301 Antonio Williams (WR, WAS, 22yo, rookie) — Out [IR]
   - 9486 Dontayvion Wicks (WR, PHI, 25yo) — IR [IR]
 - **TE** (3)
   - 4217 George Kittle (TE, SF, 33yo)
-  - 9484 Tucker Kraft (TE, GB, 26yo) — Out
   - 8131 Isaiah Likely (TE, NYG, 26yo)
+  - 9484 Tucker Kraft (TE, GB, 26yo) — Out
 - **K** (1)
   - 3451 Ka'imi Fairbairn (K, HOU, 32yo)
 - **DEF** (1)
@@ -249,11 +249,11 @@ Lineup gaps: exactly 1 K with no backup; exactly 1 DEF with no backup.
   - 5854 Drew Lock (QB, SEA, 30yo) — IR [IR]
 - **RB** (8)
   - 4034 Christian McCaffrey (RB, SF, 30yo)
+  - 8150 Kyren Williams (RB, LAR, 26yo)
   - 11584 Bucky Irving (RB, TB, 24yo)
+  - 5892 David Montgomery (RB, HOU, 29yo) — IR
   - 7611 Rhamondre Stevenson (RB, NE, 28yo)
   - 12534 Kyle Monangai (RB, CHI, 24yo)
-  - 8150 Kyren Williams (RB, LAR, 26yo)
-  - 5892 David Montgomery (RB, HOU, 29yo) — IR
   - 13305 Mike Washington Jr. (RB, LV, 23yo, rookie)
   - 13424 Seth McGowan (RB, IND, 25yo, rookie) — Out
 - **WR** (8)
@@ -266,9 +266,9 @@ Lineup gaps: exactly 1 K with no backup; exactly 1 DEF with no backup.
   - 9493 Puka Nacua (WR, LAR, 25yo) — IR [IR]
   - 12536 Jaylin Noel (WR, HOU, 24yo) — IR [IR]
 - **TE** (3)
-  - 11603 AJ Barner (TE, SEA, 24yo)
-  - 12517 Colston Loveland (TE, CHI, 22yo) — Out
   - 7600 Pat Freiermuth (TE, PIT, 28yo)
+  - 12517 Colston Loveland (TE, CHI, 22yo) — Out
+  - 11603 AJ Barner (TE, SEA, 24yo)
 - **K** (1)
   - 11533 Brandon Aubrey (K, DAL, 31yo)
 - **DEF** (1)
@@ -322,27 +322,27 @@ Lineup gaps: exactly 1 DEF with no backup.
 
 - **QB** (3)
   - 4984 Josh Allen (QB, BUF, 30yo)
-  - 4892 Baker Mayfield (QB, TB, 31yo)
   - 421 Matthew Stafford (QB, LAR, 38yo)
+  - 4892 Baker Mayfield (QB, TB, 31yo)
 - **RB** (6)
   - 8138 James Cook III (RB, BUF, 27yo)
-  - 4866 Saquon Barkley (RB, PHI, 29yo)
-  - 7594 Chuba Hubbard (RB, CAR, 27yo)
   - 6790 D'Andre Swift (RB, CHI, 27yo) — Out
+  - 7594 Chuba Hubbard (RB, CAR, 27yo)
+  - 4866 Saquon Barkley (RB, PHI, 29yo)
   - 4137 James Conner (RB, ARI, 31yo) — IR [IR]
   - 9508 Tyjae Spears (RB, TEN, 25yo) — IR [IR]
 - **WR** (7)
   - 6801 Tee Higgins (WR, CIN, 27yo)
   - 2216 Mike Evans (WR, SF, 33yo) — Questionable
+  - 5872 Deebo Samuel Sr. (WR, SF, 30yo) — Questionable
   - 13281 Jordyn Tyson (WR, NO, 22yo, rookie)
   - 6819 Michael Pittman Jr. (WR, PIT, 29yo)
-  - 5872 Deebo Samuel Sr. (WR, SF, 30yo) — Questionable
   - 13311 Chris Bell (WR, MIA, 22yo, rookie)
   - 13268 Elijah Sarratt (WR, BAL, 23yo, rookie)
 - **TE** (4)
   - 11604 Brock Bowers (TE, LV, 24yo)
-  - 5012 Mark Andrews (TE, BAL, 31yo)
   - 5022 Dallas Goedert (TE, PHI, 31yo) — Out
+  - 5012 Mark Andrews (TE, BAL, 31yo)
   - 3271 Tyler Higbee (TE, LAR, 33yo)
 - **K** (2)
   - 6083 Matt Gay (K, LV, 32yo)
@@ -436,24 +436,24 @@ Record 6-8-0 · PF 2017.12 · PA 2116.4 · FAAB left 100
 Lineup gaps: exactly 1 K with no backup; exactly 1 DEF with no backup.
 
 - **QB** (4)
-  - 9758 C.J. Stroud (QB, HOU, 25yo)
   - 9228 Bryce Young (QB, CAR, 25yo)
   - 1373 Geno Smith (QB, NYJ, 36yo)
+  - 9758 C.J. Stroud (QB, HOU, 25yo)
   - 6904 Jalen Hurts (QB, PHI, 28yo) — IR [IR]
 - **RB** (8)
   - 8155 Breece Hall (RB, NYJ, 25yo)
-  - 11729 Sione Vaki (RB, DET, 25yo) — Out
   - 7588 Javonte Williams (RB, DAL, 26yo) — Questionable
   - 12529 TreVeyon Henderson (RB, NE, 24yo) — IR
   - 8132 Tyler Allgeier (RB, ARI, 26yo)
   - 11576 Braelon Allen (RB, NYJ, 22yo)
   - 12495 Ollie Gordon II (RB, MIA, 22yo) — Out
+  - 11729 Sione Vaki (RB, DET, 25yo) — Out
   - 9226 De'Von Achane (RB, MIA, 25yo) — IR [IR]
 - **WR** (9)
   - 12514 Emeka Egbuka (WR, TB, 24yo)
   - 9997 Zay Flowers (WR, BAL, 26yo)
-  - 13346 Denzel Boston (WR, CLE, 23yo, rookie) — Out
   - 9756 Jordan Addison (WR, MIN, 24yo)
+  - 13346 Denzel Boston (WR, CLE, 23yo, rookie) — Out
   - 10213 Tre Tucker (WR, LV, 25yo)
   - 13274 Germie Bernard (WR, PIT, 23yo, rookie)
   - 11637 Keon Coleman (WR, BUF, 23yo)
@@ -471,7 +471,7 @@ Lineup gaps: exactly 1 K with no backup; exactly 1 DEF with no backup.
 
 No points have been scored yet this week — these are the scheduled pairings.
 
-- Time for Healing  (roster 2) vs Too Rough on the Rope (roster 9)
+- 2028 King Kings Champ (roster 2) vs Too Rough on the Rope (roster 9)
 - The Cute Boys (roster 3) vs The SKREEEEEquel (roster 5)
 - Auburn Cadillacs (roster 1) vs Lola is the Boss (roster 7)
 - John’s Team (roster 6) vs Burrow it in me daddy (roster 8)
@@ -490,18 +490,18 @@ Who currently owns each future pick, after trades. `(own)` means the team's own 
 - 2028: 1st (own), 2nd (own), 3rd (own)
 - 2029: 1st (own), 2nd (own), 3rd (own)
 
-**Time for Healing ** (roster_id 2)
+**2028 King Kings Champ** (roster_id 2)
 - 2027: 1st (from The SKREEEEEquel), 2nd (from Auburn Cadillacs), 3rd (own), 3rd (from The SKREEEEEquel), 3rd (from Burrow it in me daddy)
 - 2028: 1st (own), 2nd (own), 3rd (own), 3rd (from The SKREEEEEquel)
 - 2029: 1st (own), 2nd (own), 3rd (own)
 
 **The Cute Boys** (roster_id 3)
-- 2027: 1st (from Auburn Cadillacs), 1st (from Time for Healing ), 1st (own), 2nd (from Too Rough on the Rope)
+- 2027: 1st (from Auburn Cadillacs), 1st (from 2028 King Kings Champ), 1st (own), 2nd (from Too Rough on the Rope)
 - 2028: 1st (own), 2nd (own), 3rd (own)
 - 2029: 1st (own), 2nd (own), 3rd (own)
 
 **Huge Nuts, Tiny Penix** (roster_id 4)
-- 2027: 1st (own), 1st (from Limp Spankers), 2nd (from Time for Healing ), 2nd (from The Cute Boys), 2nd (own), 2nd (from John’s Team)
+- 2027: 1st (own), 1st (from Limp Spankers), 2nd (from 2028 King Kings Champ), 2nd (from The Cute Boys), 2nd (own), 2nd (from John’s Team)
 - 2028: 1st (own), 2nd (own), 3rd (own)
 - 2029: 1st (own), 2nd (own), 3rd (own)
 
@@ -630,7 +630,7 @@ Players on no roster in this league who are on an NFL team and have had recent n
 - 8800 Malik Davis (RB, DAL, 28yo) — IR
 - 11370 Chris Brooks (RB, GB, 26yo)
 - 12928 Amar Johnson (RB, LAC, 23yo)
-- 12048 George Holani (RB, SEA, 26yo) — IR
+- 12048 George Holani (RB, SEA, 27yo) — IR
 - 12412 Terrell Jennings (RB, NE, 25yo)
 - 13277 CJ Donaldson (RB, NO, 22yo, rookie) — IR
 - 8207 Tyler Goodson (RB, DAL, 26yo) — IR
@@ -643,7 +643,7 @@ Players on no roster in this league who are on an NFL team and have had recent n
 - 12969 Lan Larison (RB, NE, 25yo)
 - 12544 LeQuint Allen Jr. (RB, JAX, 22yo)
 - 11571 Isaiah Davis (RB, NYJ, 24yo)
-- 13419 Jaydn Ott (RB, KC, 23yo, rookie)
+- 13419 Jaydn Ott (RB, KC, 24yo, rookie)
 - 6918 Salvon Ahmed (RB, CHI, 27yo)
 - 13418 Robert Henry Jr. (RB, WAS, 24yo, rookie) — Out
 - 6039 Ty Johnson (RB, BUF, 29yo)
@@ -707,7 +707,7 @@ Players on no roster in this league who are on an NFL team and have had recent n
 
 ### WR (100)
 
-- 8676 Rashid Shaheed (WR, SEA, 28yo)
+- 8676 Rashid Shaheed (WR, SEA, 28yo) — Questionable
 - 6783 Jerry Jeudy (WR, CLE, 27yo)
 - 9504 Kayshon Boutte (WR, HOU, 24yo) — Out
 - 11618 Jalen McMillan (WR, TB, 25yo)
@@ -734,8 +734,10 @@ Players on no roster in this league who are on an NFL team and have had recent n
 - 12475 Ricky White III (WR, SEA, 24yo)
 - 13208 Kyrese Rowan (WR, NO, 25yo)
 - 2750 DeAndre Carter (WR, DET, 33yo) — Out
+- 11311 Jason Brownlee (WR, LV, 27yo)
 - 13743 Joseph Manjack IV (WR, NYJ, 24yo, rookie)
 - 12884 Quincy Skinner Jr. (WR, GB, 23yo)
+- 5113 Cedrick Wilson Jr. (WR, DET, 31yo)
 - 12803 Luke Grimm (WR, LAC, 25yo)
 - 13411 Zavion Thomas (WR, CHI, 22yo, rookie)
 - 13343 Vinny Anthony II (WR, ATL, 23yo, rookie)
@@ -761,11 +763,10 @@ Players on no roster in this league who are on an NFL team and have had recent n
 - 11895 Mason Tipton (WR, NO, 26yo) — PUP
 - 11911 Jeshaun Jones (WR, MIN, 26yo)
 - 11320 Nikko Remigio (WR, HOU, 27yo)
-- 7559 Ihmir Smith-Marsette (WR, BAL, 27yo)
 - 12788 Will Sheppard (WR, MIA, 24yo)
 - 13329 Malik Benson (WR, LV, 24yo, rookie) — Out
 - 10226 Andrei Iosivas (WR, CIN, 27yo)
-- 12889 Beaux Collins (WR, ATL, 23yo) — Out
+- 12889 Beaux Collins (WR, ATL, 24yo) — Out
 - 13380 Brenen Thompson (WR, LAC, 23yo, rookie) — IR
 - 8119 Jahan Dotson (WR, ATL, 26yo)
 - 8076 Michael Bandy (WR, DEN, 29yo)
@@ -791,7 +792,7 @@ Players on no roster in this league who are on an NFL team and have had recent n
 - 12925 Jamaal Pritchett (WR, NYJ, 23yo)
 - 2334 Phillip Dorsett (WR, ARI, 33yo)
 - 7596 Elijah Moore (WR, PHI, 26yo)
-- 13173 Jimmy Holiday (WR, KC, 24yo) — IR
+- 13173 Jimmy Holiday (WR, KC, 25yo) — IR
 - 12848 Josh Kelly (WR, HOU, 25yo) — Out
 - 13582 Anthony Smith (WR, DAL, 24yo, rookie)
 - 12539 Arian Smith (WR, NYJ, 25yo) — IR
@@ -806,7 +807,6 @@ Players on no roster in this league who are on an NFL team and have had recent n
 - 13830 Kyle Dixon (WR, NE, 26yo, rookie)
 - 13825 Malik McClain (WR, NYJ, 24yo, rookie)
 - 11034 Jalen Brooks (WR, ARI, 26yo) — IR
-- 5970 Greg Dortch (WR, BUF, 28yo)
 
 ### TE (60)
 
@@ -827,6 +827,7 @@ Players on no roster in this league who are on an NFL team and have had recent n
 - 8107 Nikola Kalinic (TE, CHI, 29yo) — IR
 - 13013 Mark Redman (TE, GB, 24yo)
 - 12062 Cam Grandy (TE, CIN, 27yo)
+- 12154 Messiah Swinson (TE, CAR, 26yo)
 - 10210 Cameron Latu (TE, NE, 26yo)
 - 8249 Lucas Krull (TE, DEN, 28yo)
 - 13432 Khalil Dinkins (TE, SF, 24yo, rookie)
@@ -869,7 +870,6 @@ Players on no roster in this league who are on an NFL team and have had recent n
 - 13249 Thomas Gordon (TE, DET, 26yo)
 - 13434 Will Kacmarek (TE, MIA, 23yo, rookie) — Questionable
 - 12079 Treyton Welch (TE, NO, 25yo)
-- 12883 Joshua Simon (TE, CAR, 26yo)
 
 ### K (25)
 
@@ -892,12 +892,12 @@ Players on no roster in this league who are on an NFL team and have had recent n
 - 11261 Andre Szmyt (K, CLE, 28yo)
 - 10955 Chad Ryland (K, ARI, 27yo)
 - 6528 Joey Slye (K, TEN, 30yo)
+- 13066 Ben Sauls (K, NYG, 25yo)
 - 13833 Dominic Zvada (K, NYG, 23yo, rookie)
 - 11145 Tanner Brown (K, NO, 26yo)
 - 5119 Jason Sanders (K, NYJ, 31yo)
 - 1264 Justin Tucker (K, KC, 37yo)
 - 5095 Daniel Carlson (K, MIA, 31yo)
-- 11789 Joshua Karty (K, LAR, 24yo)
 
 ### DEF (22)
 
@@ -928,61 +928,61 @@ Players on no roster in this league who are on an NFL team and have had recent n
 
 Activity across every Sleeper league, not just this one — a signal about which players are being picked up generally.
 
-- 12472 Raheim Sanders (RB, CLE, 24yo) · 413528 transactions
-- 8111 Cade Otton (TE, TB, 27yo) · 204150 transactions
-- 13317 Ted Hurst III (WR, TB, 22yo, rookie) · 149640 transactions
-- 8205 Isiah Pacheco (RB, DET, 27yo) · 112992 transactions
-- 9754 Quentin Johnston (WR, LAC, 25yo) · 93709 transactions — already rostered in this league
-- 7694 Tommy Tremble (TE, CAR, 26yo) · 92376 transactions
-- 5119 Jason Sanders (K, NYJ, 31yo) · 77520 transactions
-- 10218 Xavier Hutchinson (WR, HOU, 26yo) · 58898 transactions — already rostered in this league
-- 12492 Pat Bryant (WR, DEN, 24yo) · 49448 transactions — already rostered in this league
-- 12524 Shedeur Sanders (QB, CLE, 24yo) · 41240 transactions — already rostered in this league
-- TB Tampa Bay Buccaneers (DEF, TB) · 36000 transactions — already rostered in this league
-- 3271 Tyler Higbee (TE, LAR, 33yo) · 32238 transactions — already rostered in this league
-- 11562 Spencer Rattler (QB, NO, 26yo) · 31000 transactions
-- 9480 Brenton Strange (TE, JAX, 25yo) · 29817 transactions — already rostered in this league
-- 2359 Ameer Abdullah (RB, JAX, 33yo) · 29802 transactions
-- WAS Washington Commanders (DEF, WAS) · 27251 transactions
-- 5995 Justice Hill (RB, BAL, 29yo) · 26406 transactions — already rostered in this league
-- 12502 Gunnar Helm (TE, TEN, 24yo) · 25592 transactions
-- 4144 Jonnu Smith (TE, GB, 31yo) · 25109 transactions
-- 8134 Khalil Shakir (WR, BUF, 26yo) · 22077 transactions — already rostered in this league
-- 13414 Kaelon Black (RB, SF, 25yo, rookie) · 22057 transactions — already rostered in this league
-- SF San Francisco 49ers (DEF, SF) · 21237 transactions
-- GB Green Bay Packers (DEF, GB) · 18441 transactions
-- 9756 Jordan Addison (WR, MIN, 24yo) · 17451 transactions — already rostered in this league
-- 10213 Tre Tucker (WR, LV, 25yo) · 17250 transactions — already rostered in this league
+- 9506 Sean Tucker (RB, TB, 25yo) · 3140991 transactions
+- 12472 Raheim Sanders (RB, CLE, 24yo) · 1227632 transactions
+- 12787 Josh Williams (RB, TB, 25yo) · 921303 transactions
+- 8111 Cade Otton (TE, TB, 27yo) · 652428 transactions
+- 13317 Ted Hurst III (WR, TB, 22yo, rookie) · 649662 transactions
+- 7694 Tommy Tremble (TE, CAR, 26yo) · 397584 transactions
+- 5119 Jason Sanders (K, NYJ, 31yo) · 369880 transactions
+- 9754 Quentin Johnston (WR, LAC, 25yo) · 358533 transactions — already rostered in this league
+- WAS Washington Commanders (DEF, WAS) · 335062 transactions
+- 3271 Tyler Higbee (TE, LAR, 33yo) · 203319 transactions — already rostered in this league
+- 8205 Isiah Pacheco (RB, DET, 27yo) · 190760 transactions
+- 12492 Pat Bryant (WR, DEN, 24yo) · 190648 transactions — already rostered in this league
+- TB Tampa Bay Buccaneers (DEF, TB) · 185210 transactions — already rostered in this league
+- 10218 Xavier Hutchinson (WR, HOU, 26yo) · 171122 transactions — already rostered in this league
+- 4144 Jonnu Smith (TE, GB, 31yo) · 143423 transactions
+- GB Green Bay Packers (DEF, GB) · 126356 transactions
+- 5995 Justice Hill (RB, BAL, 29yo) · 124020 transactions — already rostered in this league
+- 12524 Shedeur Sanders (QB, CLE, 24yo) · 119912 transactions — already rostered in this league
+- 11562 Spencer Rattler (QB, NO, 26yo) · 92904 transactions
+- 13414 Kaelon Black (RB, SF, 25yo, rookie) · 87472 transactions — already rostered in this league
+- 13276 Omar Cooper Jr. (WR, NYJ, 23yo, rookie) · 86408 transactions — already rostered in this league
+- SF San Francisco 49ers (DEF, SF) · 85674 transactions
+- 8134 Khalil Shakir (WR, BUF, 26yo) · 83718 transactions — already rostered in this league
+- 421 Matthew Stafford (QB, LAR, 38yo) · 81765 transactions — already rostered in this league
+- NYJ New York Jets (DEF, NYJ) · 80290 transactions
 
 ## Most dropped across all of Sleeper (last 24h)
 
 Activity across every Sleeper league, not just this one — a signal about which players are being picked up generally.
 
-- 11729 Sione Vaki (RB, DET, 25yo) — Out · 210833 transactions — already rostered in this league
-- 10219 Chris Rodriguez Jr. (RB, JAX, 27yo) — Out · 186156 transactions — already rostered in this league
-- 9484 Tucker Kraft (TE, GB, 26yo) — Out · 128348 transactions — already rostered in this league
-- 13269 Fernando Mendoza (QB, LV, 23yo, rookie) · 59264 transactions — already rostered in this league
-- LV Las Vegas Raiders (DEF, LV) · 54468 transactions
-- 9480 Brenton Strange (TE, JAX, 25yo) · 52011 transactions — already rostered in this league
-- 11557 Joe Milton (QB, PHI, 26yo) · 49560 transactions — already rostered in this league
-- 6130 Devin Singletary (RB, NYG, 29yo) · 47538 transactions
-- CLE Cleveland Browns (DEF, CLE) · 45787 transactions — already rostered in this league
-- 2505 Darren Waller (TE, CAR, 34yo) — Out · 43344 transactions — already rostered in this league
-- 13337 Emmett Johnson (RB, KC, 23yo, rookie) · 42255 transactions — already rostered in this league
-- 11603 AJ Barner (TE, SEA, 24yo) · 40914 transactions — already rostered in this league
-- 11579 Audric Estime (RB, NO, 23yo) · 39585 transactions — already rostered in this league
-- 13285 Malachi Fields (WR, NYG, 23yo, rookie) · 39020 transactions — already rostered in this league
-- 13322 Sam Roush (TE, CHI, 23yo, rookie) · 38241 transactions — already rostered in this league
-- 6650 Chase McLaughlin (K, TB, 30yo) · 34928 transactions — already rostered in this league
-- 9482 Michael Mayer (TE, LV, 25yo) · 33579 transactions — already rostered in this league
-- 13421 Eli Raridon (TE, NE, 22yo, rookie) · 28329 transactions — already rostered in this league
-- JAX Jacksonville Jaguars (DEF, JAX) · 25692 transactions
-- 7042 Tyler Bass (K, BUF, 29yo) · 25690 transactions — already rostered in this league
-- 8135 Treylon Burks (WR, WAS, 26yo) · 25333 transactions
-- 8205 Isiah Pacheco (RB, DET, 27yo) · 23928 transactions
-- 1166 Kirk Cousins (QB, MIN, 38yo) · 23816 transactions — already rostered in this league
-- 5012 Mark Andrews (TE, BAL, 31yo) · 23805 transactions — already rostered in this league
-- 12718 Konata Mumpfield (WR, LAR, 24yo) · 22581 transactions
+- 11729 Sione Vaki (RB, DET, 25yo) — Out · 1157716 transactions — already rostered in this league
+- 10219 Chris Rodriguez Jr. (RB, JAX, 27yo) — Out · 535581 transactions — already rostered in this league
+- 9484 Tucker Kraft (TE, GB, 26yo) — Out · 361136 transactions — already rostered in this league
+- CLE Cleveland Browns (DEF, CLE) · 321188 transactions — already rostered in this league
+- LV Las Vegas Raiders (DEF, LV) · 288054 transactions
+- 9480 Brenton Strange (TE, JAX, 25yo) · 268884 transactions — already rostered in this league
+- 6130 Devin Singletary (RB, NYG, 29yo) · 245628 transactions
+- 13269 Fernando Mendoza (QB, LV, 23yo, rookie) · 229832 transactions — already rostered in this league
+- JAX Jacksonville Jaguars (DEF, JAX) · 208992 transactions
+- 8205 Isiah Pacheco (RB, DET, 27yo) · 198680 transactions
+- 11557 Joe Milton (QB, PHI, 26yo) · 192456 transactions — already rostered in this league
+- 11579 Audric Estime (RB, NO, 23yo) · 181215 transactions — already rostered in this league
+- 13322 Sam Roush (TE, CHI, 23yo, rookie) · 171787 transactions — already rostered in this league
+- 11603 AJ Barner (TE, SEA, 24yo) · 169572 transactions — already rostered in this league
+- 2505 Darren Waller (TE, CAR, 34yo) — Out · 167265 transactions — already rostered in this league
+- 9482 Michael Mayer (TE, LV, 25yo) · 149058 transactions — already rostered in this league
+- 12718 Konata Mumpfield (WR, LAR, 24yo) · 147663 transactions
+- 13285 Malachi Fields (WR, NYG, 23yo, rookie) · 132230 transactions — already rostered in this league
+- 13337 Emmett Johnson (RB, KC, 23yo, rookie) · 131814 transactions — already rostered in this league
+- 6650 Chase McLaughlin (K, TB, 30yo) · 131240 transactions — already rostered in this league
+- 11435 Emanuel Wilson (RB, SEA, 27yo) · 121293 transactions
+- 9502 Tank Dell (WR, HOU, 27yo) · 117416 transactions
+- 6083 Matt Gay (K, LV, 32yo) · 115855 transactions — already rostered in this league
+- 13421 Eli Raridon (TE, NE, 22yo, rookie) · 112588 transactions — already rostered in this league
+- 11539 Jake Bates (K, DET, 27yo) · 102864 transactions — already rostered in this league
 
 ## Reference
 
@@ -1009,7 +1009,7 @@ Say so rather than inventing an answer if asked about:
 
 ### Checking this page was actually read
 
-If someone doubts the answer came from this document, the generated timestamp is `2026-12-15T06:47:23Z`. Quoting it back proves the page was read.
+If someone doubts the answer came from this document, the generated timestamp is `2026-12-16T04:23:41Z`. Quoting it back proves the page was read.
 
 ### Fetching newer data directly
 
